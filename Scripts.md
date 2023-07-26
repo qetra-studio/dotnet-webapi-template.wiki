@@ -1,3 +1,4 @@
+# Renaming solution
 For solution renaming you might use our script to keep it simple and fast.
 
 You need to open your **Terminal** in solution path. Next you need to execute command `npm install`.
