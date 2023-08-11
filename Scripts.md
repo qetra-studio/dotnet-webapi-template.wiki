@@ -17,3 +17,6 @@ By default you can use our snippets to create new files. List on snippets:
 * RMediatrRequest
 * RMediatrRequestOfT
 * RStartupAction
+
+# Layers for Rider
+For enable Layers you need to find **Manage Layers** setting. In list of option you can choose whatever you want and click **Add layer** button. Then choose file with extension DotSettings that is in **rider/layers** folder.
