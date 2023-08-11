@@ -5,7 +5,6 @@ You need to open your **Terminal** in solution path. Next you need to execute co
 
 After successful installing packages you should change directory by command `cd ./scripts` and finally execute `node rename-solution SolutionName` or `node rename-solution.js SolutionName` for macOs/linux. Done!
 
-# Class templates
 ## Install our templates for Visual Studio 2022
 You need to find path of your **User templates** stored. By default it is `%USERPROFILE%\Documents\Visual Studio 2022\Templates\ItemTemplates` but probably it stored in OneDrive folder so will be `%USERPROFILE%\OneDrive\Documents\Visual Studio 2022\Templates\ItemTemplates`. 
 
