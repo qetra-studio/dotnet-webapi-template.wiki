@@ -11,7 +11,7 @@ You need to find path of your **User templates** stored. By default it is `%USER
 After you found your path you need to do `cd ./vs2022` and execute `node inject-templates "full path to your visual studio templates"`(NOTE: path should be in quotes. Then you should reload your Visual Studio and you will find our item templates.
 
 # Snippets for Visual Studio Code 2022
-By default you can use our snippets to create new files. List on snippets hotkey: 
+By default you can use our snippets to create new files. List on snippets: 
 * RCron
 * RMappingProfile
 * RMediatrRequest
