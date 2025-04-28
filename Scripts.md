@@ -19,4 +19,4 @@ By default you can use our snippets to create new files. List on snippets:
 * RStartupAction
 
 # Layers for Rider
-To enable Layers you need to find `Manage Layers` setting. In list of option you can choose whatever you want and click `Add layer` button. Then choose file with extension `DotSettings` that is in `rider/layers` folder.
+To enable Rider Layers you need to find `Manage Layers` setting. In list of option you can choose whatever you want and click `Add layer` button. Then choose file with extension `DotSettings` that is in `rider/layers` folder.
